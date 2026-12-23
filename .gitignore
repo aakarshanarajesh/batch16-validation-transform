@@ -1,0 +1,11 @@
+config/settings.ini
+.env
+logs/*.log
+output/*.csv
+data/archive/*.csv
+data/rejected/*.csv
+__pycache__/
+*.pyc
+*.db
+.venv/
+.pytest_cache/
